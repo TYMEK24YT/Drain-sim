@@ -1,0 +1,7 @@
+node_modules/
+dist/
+DrainSim.html
+profil/
+.claude/
+js/_*.js
+*.log

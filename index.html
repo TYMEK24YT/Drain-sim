@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Drain Sim</title>
+<meta name="description" content="Open source first-person game about pumping water out of flooded places. Real flowing water on the GPU, cars, boats, people, a sandbox and a level editor. Made with three.js.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="menu">
+<canvas id="c" tabindex="0" aria-label="Drain Sim"></canvas>
+<div id="hud"><div id="cross"></div><div id="ring"></div><div id="tip"></div><div id="name"></div><div id="time" hidden></div><div id="toast" role="status"></div>
+<div id="meter" class="glass"><div><span id="mv"></span><span id="mt"></span></div><p><i id="mb"></i><u id="mg"></u></p><div id="net" hidden><span id="nt"></span><p><i id="nb"></i></p></div></div><div id="tasks" class="glass"></div><div id="cash"></div><div id="fps" hidden></div><div id="gauge" class="glass" hidden></div><div id="bar" class="glass"></div></div>
+<div id="marks"></div>
+<div id="pal" class="glass" hidden></div>
+<div id="con" class="glass" hidden><div></div><p></p><input spellcheck="false" autocomplete="off" aria-label="Command"></div>
+<main id="menu">
+<header><h1>Drain <span>Sim</span></h1><div id="tabs" role="tablist"><button data-t2="lv" class="on" data-t="Places">Places</button><button data-t2="shop" data-t="Shop">Shop</button><button data-t2="edt" data-t="Editor">Editor</button><button data-t2="lan" data-t="Language">Language</button><button data-t2="opt" data-t="Options">Options</button><button data-t2="keys" data-t="Controls">Controls</button><button data-t2="adm" data-t="Admin">Admin</button></div><div id="purse"></div></header>
+<div id="body">
+<div id="gpu" hidden><b><span data-t="The game runs on the slower graphics card">The game runs on the slower graphics card</span>: <span id="gpun"></span></b><span data-t="It may stutter. Close this tab and start the game with play.bat from the game folder, or choose High performance for your browser in Windows graphics settings.">It may stutter. Close this tab and start the game with play.bat from the game folder, or choose High performance for your browser in Windows graphics settings.</span></div>
+<p id="msg" role="status"></p>
+<section id="lv"><div id="lev"></div></section>
+<section id="shop" hidden></section>
+<section id="edt" class="li" hidden></section>
+<section id="lan" hidden></section>
+<section id="opt" class="li" hidden></section>
+<section id="adm" class="li" hidden></section>
+<section id="keys" hidden><kbd>W A S D</kbd><span data-t="walk, swim, drive">walk, swim, drive</span><kbd>Space</kbd><span data-t="jump, come up, brake">jump, come up, brake</span><kbd>C</kbd><span data-t="dive">dive</span><kbd>Shift</kbd><span data-t="run">run</span><kbd>E</kbd><span data-t="unclog, repair, open, pick up, rescue, get in and out">unclog, repair, open, pick up, rescue, get in and out</span><kbd data-t="Left button">Left button</kbd><span data-t="use the tool: dig, place, push water, suck">use the tool: dig, place, push water, suck</span><kbd data-t="Right button">Right button</kbd><span data-t="the other way: pour soil, scoop water, take back, change the pump">the other way: pour soil, scoop water, take back, change the pump</span><kbd>1–9</kbd><span data-t="tools, also the mouse wheel">tools, also the mouse wheel</span><kbd>L</kbd><span data-t="flashlight">flashlight</span><kbd>V</kbd><span data-t="camera in a vehicle">camera in a vehicle</span><kbd>Q</kbd><span data-t="list of things to create (sandbox, editor)">list of things to create (sandbox, editor)</span><kbd>T</kbd><span data-t="turn the thing you are placing">turn the thing you are placing</span><kbd>G</kbd><span data-t="fly (sandbox or admin)">fly (sandbox or admin)</span><kbd>` /</kbd><span data-t="command console">command console</span><kbd>R</kbd><span data-t="start the place again">start the place again</span><kbd>F</kbd><span data-t="full screen">full screen</span><kbd>H</kbd><span data-t="hide the texts">hide the texts</span><kbd>Esc</kbd><span data-t="menu">menu</span></section>
+</div>
+<footer><div id="how"><div id="dif" class="seg"></div><p id="difs"></p></div><p id="intro"></p><button id="fs">Full screen</button><button id="go" disabled>Loading…</button></footer>
+</main>
+<div id="win"><div class="glass"><h2 id="wh"></h2><p id="wt"></p><strong id="wm"></strong><button id="wn"></button><button id="ws"></button></div></div>
+<div id="load"></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.min.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

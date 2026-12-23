@@ -1,0 +1,23 @@
+{
+  "name": "drain-sim",
+  "version": "2.0.0",
+  "description": "First-person WebGL game about pumping water out of flooded places, with real flowing water, vehicles, people, a sandbox and a level editor",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node serve.mjs",
+    "build": "node tools/locales.mjs && node build.mjs",
+    "locales": "node tools/locales.mjs",
+    "format": "prettier --write \"js/*.js\" \"tools/*.mjs\" \"*.mjs\" style.css",
+    "check": "node tools/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.2.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.4.0"
+  }
+}
